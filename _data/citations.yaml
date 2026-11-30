@@ -1,5 +1,18 @@
 # DO NOT EDIT, GENERATED AUTOMATICALLY
 
+- id: doi:10.1080/14737140.2026.2763249
+  title: Evaluating vorasidenib in the treatment of IDH1-mutant or IDH2-mutant low-grade
+    gliomas
+  authors:
+  - Xin Wang
+  - Thiago Muniz
+  - Warren P. Mason
+  publisher: Expert Review of Anticancer Therapy
+  date: '2026-11-17'
+  link: https://doi.org/hctp7x
+  orcid: 0000-0001-6292-3087
+  plugin: orcid.py
+  file: orcid.yaml
 - id: doi:10.1007/s11060-026-05602-7
   title: 'Treatment patterns and outcomes in high-risk WHO grade 2 diffuse glioma:
     a multicentre retrospective cohort study'
