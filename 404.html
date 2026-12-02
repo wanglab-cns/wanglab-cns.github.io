@@ -84,8 +84,7 @@
   }
 </script>
 
-<link rel="alternate" type="application/rss+xml" href="https://wanglab-cns.github.io/feed.xml">
-
+<link rel="icon" href="/images/favicon.svg">
   <!-- Google Fonts -->
 <!-- automatically get url from fonts used in theme file -->
 
@@ -326,68 +325,41 @@
 
 
 
-
-<header class="background" style="--image: url('/images/brain_background.jpg')" data-dark="true">
+<header class="background" style="--image: url('')" data-dark="false">
   <a href="/" class="home">
     
       <span class="logo">
         
-          <svg xmlns="http://www.w3.org/2000/svg" viewbox="-40 -60 80 100">
-  <style>
-    .bubble {
-      animation: float 2s ease-out both infinite var(--delay);
-    }
-    @keyframes float {
-      0% {
-        opacity: 0;
-      }
-      50% {
-        transform: translateY(0);
-        opacity: 0;
-      }
-      75% {
-        opacity: 1;
-      }
-      100% {
-        opacity: 0;
-        transform: translateY(-40px);
-      }
-    }
-  </style>
-  <g fill="currentColor" opacity="0.5">
-    <circle class="bubble" cx="0" cy="-10" r="3" style="--delay: 0.1s"></circle>
-    <circle class="bubble" cx="0" cy="-10" r="3" style="--delay: 0.4s"></circle>
-    <circle class="bubble" cx="0" cy="-10" r="3" style="--delay: 1.1s"></circle>
+          <?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="828" viewbox="0 0 800 414" role="img" aria-labelledby="logo-title logo-description">
+  <title id="logo-title">KXW LAB — Official Logo</title>
+  <desc id="logo-description">Approved 07 Minimal logo for the KXW translational research lab, selected December 2, 2026. Navy K and W; a teal three-node network within K; a teal DNA helix forming X with one rung at each end; small, spaced navy LAB below. Transparent background. All lettering and artwork are vector shapes. Navy #15354C; teal #55A79B.</desc>
+  <!-- Master logo: approved variant 07 Minimal. No fonts or raster images. -->
+  <g id="logo" transform="translate(41 40)">
+    <g id="initials" fill="#15354C">
+      <path id="letter-k" d="M0 26H69V105L162 26H220V65L136 134L220 205V250H162L69 171V250H0Z"></path>
+      <path id="letter-w" d="M401 26H459L497 149L535 26H579L620 149L655 26H718L653 250H600L558 124L519 250H468Z"></path>
+    </g>
+    <g id="network" fill="#55A79B">
+      <path id="network-connections" d="M184 55.5L66.5 138L184 218" fill="none" stroke="#55A79B" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"></path>
+      <circle id="network-junction" cx="66.5" cy="138" r="16"></circle>
+      <circle id="network-upper-node" cx="184" cy="55.5" r="16"></circle>
+      <circle id="network-lower-node" cx="184" cy="218" r="16"></circle>
+    </g>
+    <g id="dna-x" fill="#55A79B">
+      <g id="dna-strands" fill="none" stroke="#55A79B" stroke-width="22" stroke-linecap="butt" stroke-linejoin="round">
+        <path id="dna-strand-left-to-right" d="M260 0C260 61 279 95 320.5 130C363 167 386 212 386 260"></path>
+        <path id="dna-strand-right-to-left" d="M375 0C375 61 360 97 320.5 130C279 169 256 212 256 260"></path>
+      </g>
+      <rect id="dna-upper-rung" x="285" y="31" width="70" height="13" rx="6.5"></rect>
+      <rect id="dna-lower-rung" x="285" y="209.5" width="70" height="13" rx="6.5"></rect>
+    </g>
+    <g id="lab-lettering" transform="translate(255 289)" fill="#15354C" fill-rule="evenodd">
+      <path id="letter-l" d="M0 0H7V37.5H30V44H0Z"></path>
+      <path id="letter-a" d="M79 44L96.8 0H104.2L122 44H114.2L109.4 31H91.5L86.8 44ZM94 24.5H106.9L100.45 8Z"></path>
+      <path id="letter-b" d="M171 0H189.5C201.8 0 206.7 4.7 206.7 11.5C206.7 16.1 204 19.6 199.8 21C205.3 22.7 208 26.1 208 31.7C208 39.4 202.3 44 189.5 44H171ZM178 6.5V18.4H189.2C196.1 18.4 199.4 16.3 199.4 12.4C199.4 8.4 196.4 6.5 189.2 6.5ZM178 24.8V37.5H190C197.3 37.5 200.5 35.6 200.5 31.2C200.5 27.1 197.3 24.8 190 24.8Z"></path>
+    </g>
   </g>
-  <path fill="#38bdf8" d="
-      M 0 -22.5
-      L -19.5 -11.25
-      L -19.5 11.25
-      L 0 22.5
-      L 19.5 11.25
-      L 19.5 -11.25
-      z
-    "></path>
-  <path fill="#bae6fd" d="
-      M 0 -22.5
-      L -19.5 -11.25
-      L 0 0
-      L 19.5 -11.25
-      z
-    "></path>
-  <path fill="none" stroke="currentColor" stroke-width="5" d="
-      M -18 -53
-      L -10 -53
-      L -10 -29.2
-      L -30.3 -17.5
-      L -30.3 17.5
-      L 0 35
-      L 30.3 17.5
-      L 30.3 -17.5
-      L 10 -29.2
-      L 10 -53
-      L 18 -53
-    "></path>
 </svg>
 
         
@@ -395,9 +367,9 @@
     
     
       <span class="title-text" data-tooltip="Home">
-        
+        <!-- 
           <span class="title">Wang Lab</span>
-        
+         -->
         
           <span class="subtitle">Clinical Trials, Biomarkers, and Target Discovery</span>
         
@@ -411,14 +383,14 @@
     
     
       
-        <a href="/team/" data-tooltip="About our team">
-          Team
+        <a href="/publications/" data-tooltip="Published works">
+          Publications
         </a>
       
     
       
-        <a href="/publications/" data-tooltip="Published works">
-          Publications
+        <a href="/team/" data-tooltip="About our team">
+          Team
         </a>
       
     
@@ -473,7 +445,7 @@
     
 
 
-<footer class="background" style="--image: url('/images/brain_background.jpg')" data-dark="true" data-size="wide">
+<footer class="background" style="--image: url('')" data-dark="false" data-size="wide">
   <!--
     <div>
       Extra details like contact info or address

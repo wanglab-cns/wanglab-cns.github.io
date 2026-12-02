@@ -1,6 +1,6 @@
 .background {
   position: relative;
-  background: var(--background);
+  background: #F2F7F8;
   color: var(--text);
   z-index: 1;
 }
