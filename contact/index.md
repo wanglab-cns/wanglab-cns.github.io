@@ -12,9 +12,11 @@ We are an interdisciplinary team bridging computational pipelines, genomics, and
 ## Prospective Postdoctoral Fellows & Trainees
 We are actively recruiting talented and driven researchers. If you are interested in joining our group, please email with the subject line [Prospective Postdoc / Graduate Student] - Your Name and include:
 
-Current CV highlighting relevant computational, statistical, or biological experience
+- A current CV highlighting relevant computational, statistical, or biological experience.
 
-A brief statement of interest outlining your research background and what you hope to work on in the lab
+- A brief statement of interest outlining your research background and what you hope to work on in the lab.
+
+If you are a rotation student in MBP, please email with the subject line [MBP Rotation Student] - Your Name.
 
 ## General Inquiries & Collaborations
 For academic collaborations or other questions, please contact us at below email.

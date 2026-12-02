@@ -31,6 +31,12 @@
   bundle install
   ```
 
+  Then, run the following command to build and serve the website locally:
+
+  ```bash
+  bundle exec jekyll serve --livereload --host 0.0.0.0
+  ```
+
   ## Updating the website
 
   The website is automatically built and deployed to GitHub Pages whenever changes are pushed to the `main` branch. You can update the website by editing the files in this repository and pushing your changes.
