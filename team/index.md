@@ -38,10 +38,10 @@ Interested in joining our lab? Please reach out to us on our contact page.
 
 {% include section.html %}
 
-## Funding Sources
+<!-- ## Funding Sources
 
 {% capture content %}
 
 {% endcapture %}
 
-{% include grid.html style="square" content=content %}
+{% include grid.html style="square" content=content %} -->
