@@ -1,8 +1,8 @@
 ---
 name: Michael Tran
 image: images/mtran.png
-role: programmer
-affiliation: PMH
+role: alumni
+affiliation: Now at Hartwig Medical Foundation
 links:
   github: mtran-code
   email: michaelcao-anh.tran@uhn.ca

@@ -22,6 +22,9 @@ We are always interested in new members with a passion for applying computationa
 {% include list.html data="members" component="portrait" filter="role == 'undergrad'" %}
 {% include list.html data="members" component="portrait" filter="role == 'mascot'" %}
 
+## Alumni
+{% include list.html data="members" component="portrait" filter="role == 'alumni'" %}
+
 {% include section.html dark=true %}
 Interested in joining our lab? Please reach out to us on our contact page.
 
